@@ -41,8 +41,8 @@ TOOLS = [
         "accent": "#7c3aed",
     },
     {
-        "title": "Controlled HS Checker",
-        "subtitle": "查验HS检测",
+        "title": "Controlled + EUDR HS Checker",
+        "subtitle": "查验和EUDR HS检测",
         "description": "Detect controlled HS codes in invoice Excel files.",
         "category": "HS",
         "url": "https://controlhscheck.streamlit.app/",
