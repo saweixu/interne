@@ -49,14 +49,6 @@ TOOLS = [
         "accent": "#dc2626",
     },
     {
-        "title": "EUDR / EUTR HS Checker",
-        "subtitle": "EUDR / EUTR 商品编码核查",
-        "description": "Check HS codes in Excel invoices against the EUDR and EUTR lists.",
-        "category": "HS",
-        "url": "https://eudreutrcheck.streamlit.app/",
-        "accent": "#0f766e",
-    },
-    {
         "title": "EWTP Invoice Editor",
         "subtitle": "EWTP 发票修改",
         "description": "Prepare invoices for upload on EWTP.",
